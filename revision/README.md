@@ -20,6 +20,7 @@ reproducible; new measures live in `sardiag/revision.py`.
 | `rev14_mindex_mechanism.py`, `rev14_analyse.py` | R1-4: decomposition of the M-index, phantoms vs urban tiles | sardiag + semi_scenes | sardiag |
 | `rev15_panel_reference_floor.py` | R3-3: split-half check of the temporal-median floor on the S1 panel stacks | panel evalset | numpy |
 | `rev16_detection.py`, `rev16_analyse.py` | R4-2: CFAR retention of strong scatterers, real SARLO-80 and simulation (post hoc) | package + SARLO-80 patches | package |
+| `rev17_detection_maps.py` | R4 (round 2): CFAR detection applied to the outputs of one real SARLO-80 patch (Figure 9) | package + SARLO-80 patches | package |
 | `rev11_real_methods.py`, `rev11_analyse.py` | R3-5, R3-7, H2/H3 with a contrast-conditioned proxy (post hoc) | package + SARLO-80 patches | package |
 
 Run order (about 15 minutes on two cores):

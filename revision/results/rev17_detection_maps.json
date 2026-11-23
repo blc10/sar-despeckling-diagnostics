@@ -1,0 +1,183 @@
+{
+ "patch": "chunk_002_shard-00050_00028538_p00",
+ "pfa": 0.0010000000000000009,
+ "min_contrast_db": 14.0,
+ "pseudo_targets": 8,
+ "methods": {
+  "identity": {
+   "kept": 7,
+   "of": 8,
+   "threshold": 78.6961505164405,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "lee_classical_7x7": {
+   "kept": 8,
+   "of": 8,
+   "threshold": 64.239601504991,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "kuan_7x7": {
+   "kept": 8,
+   "of": 8,
+   "threshold": 26.480384629728952,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "frost_7x7": {
+   "kept": 7,
+   "of": 8,
+   "threshold": 78.9088942448339,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "enhanced_lee_7x7": {
+   "kept": 7,
+   "of": 8,
+   "threshold": 77.65873775346316,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "gamma_map_7x7": {
+   "kept": 7,
+   "of": 8,
+   "threshold": 80.38936707143814,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "mean_filter_7x7": {
+   "kept": 4,
+   "of": 8,
+   "threshold": 3.2446594541110434,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "lee_sigma_improved": {
+   "kept": 7,
+   "of": 8,
+   "threshold": 51.18205233970282,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "mulog_bm3d": {
+   "kept": 7,
+   "of": 8,
+   "threshold": 41.13364225101924,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "sar2sar_official_direct": {
+   "kept": 7,
+   "of": 8,
+   "threshold": 60.117240439270034,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "sar2sar_official_sub2": {
+   "kept": 8,
+   "of": 8,
+   "threshold": 36.99351428185752,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "merlin_s1tops_official": {
+   "kept": 4,
+   "of": 8,
+   "threshold": 79.96790075826092,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "merlin_tsx_spotlight_official": {
+   "kept": 6,
+   "of": 8,
+   "threshold": 53.853294528328256,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "cl_sar_default_official": {
+   "kept": 7,
+   "of": 8,
+   "threshold": 81.6120879489356,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "cl_sar_t2_official": {
+   "kept": 7,
+   "of": 8,
+   "threshold": 82.41184770193286,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "temporal_unet_indomain": {
+   "kept": 8,
+   "of": 8,
+   "threshold": 58.883266050315484,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "merlin_indomain": {
+   "kept": 6,
+   "of": 8,
+   "threshold": 42.047179431063874,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "guarded_anchor": {
+   "kept": 7,
+   "of": 8,
+   "threshold": 79.94087765511745,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "sds_sar_s1_reimpl": {
+   "kept": 7,
+   "of": 8,
+   "threshold": 54.081937224198995,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "point_passthrough": {
+   "kept": 5,
+   "of": 8,
+   "threshold": 84.48481073071207,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "no_point_passthrough": {
+   "kept": 0,
+   "of": 8,
+   "threshold": 24.909829372757528,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "no_gamma_tangent": {
+   "kept": 5,
+   "of": 8,
+   "threshold": 84.48481073071207,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "no_selection": {
+   "kept": 5,
+   "of": 8,
+   "threshold": 84.84093796398827,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "no_heat": {
+   "kept": 5,
+   "of": 8,
+   "threshold": 84.48481073071207,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  },
+  "with_pareto": {
+   "kept": 5,
+   "of": 8,
+   "threshold": 84.48481073071207,
+   "detections_outside_targets": 65,
+   "pixels": 64568
+  }
+ }
+}

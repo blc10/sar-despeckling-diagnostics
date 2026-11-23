@@ -44,6 +44,17 @@ def rho_ci(a, b, draws=2000, seed=20261114):
     return {"rho": st.rank_correlation(a, b), "ci_method": ci([st.rank_correlation(a[i], b[i]) for i in picks])}
 
 
+def retention_patch_ci(m, th=14.0, q="q0.999", draws=2000, seed=20261114):
+    """Share of pseudo-targets kept per method with a patch-level bootstrap (95% percentile interval)."""
+    sel = m[m.obs_contrast_db >= th].assign(kept=lambda d: d.stat > d[q])
+    per = sel.groupby(["method", "patch"]).kept.agg(["sum", "count"]).unstack("method")
+    k, n = per["sum"].fillna(0).to_numpy(), per["count"].fillna(0).to_numpy()
+    picks = np.random.default_rng(seed).integers(0, k.shape[0], size=(draws, k.shape[0]))
+    boot = np.array([k[i].sum(0) / n[i].sum(0) for i in picks])
+    lo, hi = np.percentile(boot, [2.5, 97.5], axis=0)
+    return pd.DataFrame({"retention": k.sum(0) / n.sum(0), "lo": lo, "hi": hi}, index=per["sum"].columns)
+
+
 def main():
     out = {}
     m, _, key = load("real")
@@ -84,6 +95,7 @@ def main():
                 "retention": ret.round(4).to_dict(), "true_pd": true_pd.round(4).to_dict()}
     except ValueError:
         pass
+    retention_patch_ci(m).to_csv(OUT / "rev16_real_retention_ci.csv")
     (OUT / "rev16_detection.json").write_text(json.dumps(out, indent=1) + "\n")
     print(json.dumps({k: v for k, v in out.items() if not isinstance(v, dict) or "retention" not in v}, indent=1)[:3000])
 
